@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3668-restore-finishing-order](https://github.com/ASHOKJ1952006/LEETCODE/tree/master/3668-restore-finishing-order) |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/ASHOKJ1952006/LEETCODE/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3819-rotate-non-negative-elements](https://github.com/ASHOKJ1952006/LEETCODE/tree/master/3819-rotate-non-negative-elements) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ASHOKJ1952006/LEETCODE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2485-find-the-pivot-integer](https://github.com/ASHOKJ1952006/LEETCODE/tree/master/2485-find-the-pivot-integer) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/ASHOKJ1952006/LEETCODE/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/ASHOKJ1952006/LEETCODE/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ASHOKJ1952006/LEETCODE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
